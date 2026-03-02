@@ -1,0 +1,12 @@
+{% extends 'base.html' %} {% block title %}Inicio - Gestión Pro{% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center bg-white p-5 rounded shadow-sm">
+    <h1 class="display-4 text-primary">Bienvenido a Gestión Pro</h1>
+    <p class="lead text-muted">Sistema centralizado para la gestión eficiente de tus proyectos.</p>
+    <hr class="my-4">
+    <p>Accede rápidamente a la lista completa de proyectos.</p>
+    <a href="{% url 'proyectos:lista' %}" class="btn btn-primary btn-lg">
+        <i class="bi bi-list-task"></i> Ver Proyectos </a>
+</div>
+{% endblock %}
